@@ -13,3 +13,4 @@ Base server entry: server.ts
 - POST /api/assessment/evaluate: Grade user answers
 ## Ingestion and Media
 - POST /api/ingestion/upload: Parse notes and docs
+- GET /api/media/assets: Serve visual learning aids
