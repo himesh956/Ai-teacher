@@ -12,3 +12,4 @@ Overview of frontend, backend, and Gemini integration.
 ## Frontend Structure
 - src/App.tsx: Main application shell
 - src/main.tsx: React root bootstrap
+- src/types.ts: Shared TypeScript interfaces
