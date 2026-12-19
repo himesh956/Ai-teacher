@@ -13,3 +13,4 @@ Overview of frontend, backend, and Gemini integration.
 - src/App.tsx: Main application shell
 - src/main.tsx: React root bootstrap
 - src/types.ts: Shared TypeScript interfaces
+- src/index.css: Global styles and utility classes
