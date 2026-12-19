@@ -1,2 +1,3 @@
 # Local Development Setup
 1. Clone repository and install dependencies
+2. Copy .env.example to .env and add GEMINI_API_KEY
