@@ -4,3 +4,4 @@ Guidelines for Gemini prompts in server/gemini.ts.
 - Include real-world analogies for complex CS topics
 - Enforce strict JSON schema for MCQs
 - Avoid ambiguous distractors in generated options
+- Balance theory and practice sessions per day
