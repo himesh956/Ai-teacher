@@ -1,2 +1,3 @@
 # Prompt Engineering Notes
 Guidelines for Gemini prompts in server/gemini.ts.
+- Keep explanations step-by-step and beginner friendly
