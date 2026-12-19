@@ -5,3 +5,4 @@ Guidelines for Gemini prompts in server/gemini.ts.
 - Enforce strict JSON schema for MCQs
 - Avoid ambiguous distractors in generated options
 - Balance theory and practice sessions per day
+- Add revision checkpoints every 3rd day
