@@ -3,3 +3,4 @@ Overview of frontend, backend, and Gemini integration.
 ## Core Backend Modules
 - server/teacher.ts: Core tutoring logic
 - server/planner.ts: Study plan and roadmap generation
+- server/assessment.ts: Quiz and evaluation engine
