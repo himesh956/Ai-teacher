@@ -9,3 +9,4 @@ Base server entry: server.ts
 - POST /api/planner/generate: Create study schedule
 - Accepts topic list, deadline, and daily hours
 ## Assessment Endpoints
+- POST /api/assessment/quiz: Generate topic quiz
