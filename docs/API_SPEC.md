@@ -7,3 +7,4 @@ Base server entry: server.ts
 - Supports context-aware follow-up questions
 ## Planner Endpoints
 - POST /api/planner/generate: Create study schedule
+- Accepts topic list, deadline, and daily hours
