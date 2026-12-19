@@ -11,3 +11,4 @@ Overview of frontend, backend, and Gemini integration.
 - server/db.ts: Database connection and queries
 ## Frontend Structure
 - src/App.tsx: Main application shell
+- src/main.tsx: React root bootstrap
