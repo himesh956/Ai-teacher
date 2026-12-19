@@ -6,3 +6,4 @@ Overview of frontend, backend, and Gemini integration.
 - server/assessment.ts: Quiz and evaluation engine
 - server/domainEngine.ts: Subject domain routing
 - server/gemini.ts: Gemini API client wrapper
+- server/ingestion.ts: Content parsing and ingestion
