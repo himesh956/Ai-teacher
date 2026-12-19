@@ -5,3 +5,4 @@ Base server entry: server.ts
 ## Teacher Endpoints
 - POST /api/teacher/ask: Doubt resolution endpoint
 - Supports context-aware follow-up questions
+## Planner Endpoints
