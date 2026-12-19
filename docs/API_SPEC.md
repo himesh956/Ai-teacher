@@ -3,3 +3,4 @@ Base server entry: server.ts
 ## Health Endpoint
 - GET /api/health: Verify server uptime
 ## Teacher Endpoints
+- POST /api/teacher/ask: Doubt resolution endpoint
