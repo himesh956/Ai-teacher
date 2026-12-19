@@ -12,3 +12,4 @@ Base server entry: server.ts
 - POST /api/assessment/quiz: Generate topic quiz
 - POST /api/assessment/evaluate: Grade user answers
 ## Ingestion and Media
+- POST /api/ingestion/upload: Parse notes and docs
