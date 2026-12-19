@@ -4,3 +4,4 @@ Base server entry: server.ts
 - GET /api/health: Verify server uptime
 ## Teacher Endpoints
 - POST /api/teacher/ask: Doubt resolution endpoint
+- Supports context-aware follow-up questions
