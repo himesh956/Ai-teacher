@@ -5,3 +5,4 @@ Overview of frontend, backend, and Gemini integration.
 - server/planner.ts: Study plan and roadmap generation
 - server/assessment.ts: Quiz and evaluation engine
 - server/domainEngine.ts: Subject domain routing
+- server/gemini.ts: Gemini API client wrapper
