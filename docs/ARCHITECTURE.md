@@ -8,3 +8,4 @@ Overview of frontend, backend, and Gemini integration.
 - server/gemini.ts: Gemini API client wrapper
 - server/ingestion.ts: Content parsing and ingestion
 - server/media.ts: Media asset handling
+- server/db.ts: Database connection and queries
