@@ -6,3 +6,4 @@ Base server entry: server.ts
 - POST /api/teacher/ask: Doubt resolution endpoint
 - Supports context-aware follow-up questions
 ## Planner Endpoints
+- POST /api/planner/generate: Create study schedule
