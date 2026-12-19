@@ -10,3 +10,4 @@ Base server entry: server.ts
 - Accepts topic list, deadline, and daily hours
 ## Assessment Endpoints
 - POST /api/assessment/quiz: Generate topic quiz
+- POST /api/assessment/evaluate: Grade user answers
