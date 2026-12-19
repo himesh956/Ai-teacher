@@ -9,3 +9,4 @@ Overview of frontend, backend, and Gemini integration.
 - server/ingestion.ts: Content parsing and ingestion
 - server/media.ts: Media asset handling
 - server/db.ts: Database connection and queries
+## Frontend Structure
