@@ -7,3 +7,4 @@ Overview of frontend, backend, and Gemini integration.
 - server/domainEngine.ts: Subject domain routing
 - server/gemini.ts: Gemini API client wrapper
 - server/ingestion.ts: Content parsing and ingestion
+- server/media.ts: Media asset handling
